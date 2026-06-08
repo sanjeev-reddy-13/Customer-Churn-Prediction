@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit and user settings
+.profile_default/
+.history
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Output artifacts
+churn_project/outputs/
+
+# Joblib / model artifacts
+*.pkl
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
